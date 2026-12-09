@@ -1,8 +1,24 @@
-﻿Console.WriteLine("Hello, Woooorld!");
+﻿using NetCoreFundamentos;
+
+Console.WriteLine("Hello, Woooorld!");
 //TENEMOS TIPOS DE DATOS Y TODO SON CLASES
 // UNA CLASE ESTA COMPUESTA PRO PROPIEDADES Y METODOS
 //TENEMOS POO
 //TIPOS DE DATO
+Console.WriteLine("Inicio del programa");
+Class01Prueba.MensajePrueba();
+Console.WriteLine("Dime tu nombre: "); 
+string nombre = Console.ReadLine();
+//podemos llamar a nuestro método de la clase Class01Prueba y pasarle un parámetro 
+string respuesta = Class01Prueba.MensajeBienvenida(nombre);
+Console.WriteLine(respuesta);
+Console.WriteLine("Dime un número: ");
+int numero1 = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Dime otro número: ");
+int numero2 = Convert.ToInt32(Console.ReadLine());
+int suma = Class01Prueba.SumarNumeros(numero1, numero2);
+Console.WriteLine("La suma de los números es: " + suma);
+
 
 int numero = 0;
 string texto = "Hola miércoles"; 
