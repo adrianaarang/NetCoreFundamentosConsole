@@ -29,20 +29,20 @@ Console.WriteLine("Hello, Woooorld!");
 //float numeroDecimal = 4.5f;
 //numero = (int)numeroDecimal;
 //if(numero >= 0){
-  //  Console.WriteLine("El número es positivo");
+//  Console.WriteLine("El número es positivo");
 //} else if(numero < 0){
-  //  Console.WriteLine("El número es negativo");
+//  Console.WriteLine("El número es negativo");
 //}
 //else
 //{
-  //  Console.WriteLine("El número es cero");
+//  Console.WriteLine("El número es cero");
 //}
 //for (int i = 1; i <= 10; i++)
 //{
-  //  Console.WriteLine("Valor de i : " + i);
+//  Console.WriteLine("Valor de i : " + i);
 //}
 
-
+Class02DiaSemana.GetDiaSemana(25, 5, 1989);
 Console.WriteLine("Fin del programa");
 Console.WriteLine("Inicio de programa");
 Console.WriteLine("Introduzca día: ");
