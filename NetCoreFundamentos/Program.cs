@@ -1,1 +1,29 @@
 ﻿Console.WriteLine("Hello, Woooorld!");
+//TENEMOS TIPOS DE DATOS Y TODO SON CLASES
+// UNA CLASE ESTA COMPUESTA PRO PROPIEDADES Y METODOS
+//TENEMOS POO
+//TIPOS DE DATO
+
+int numero = 0;
+string texto = "Hola miércoles"; 
+
+//las conversiones son obligatorias 
+//numero = Convert.ToInt32(texto); // esto va a fallar porque no se puede convertir un texto a numero
+texto  = numero.ToString(); // esto si funciona porque se puede convertir un numero a texto
+float numeroDecimal = 4.5f;
+numero = (int)numeroDecimal;
+if(numero >= 0){
+    Console.WriteLine("El número es positivo");
+} else if(numero < 0){
+    Console.WriteLine("El número es negativo");
+}
+else
+{
+    Console.WriteLine("El número es cero");
+}
+for (int i = 1; i <= 10; i++)
+{
+    Console.WriteLine("Valor de i : " + i);
+}
+Console.WriteLine("Fin del programa"); 
+
