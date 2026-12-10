@@ -1,8 +1,28 @@
-﻿using NetCoreFundamentos;
+﻿using LibreriasNetCore;
+using NetCoreFundamentos;
 using TextCopy;
 
+Console.WriteLine("Inicio del programa");
+Persona persona = new Persona();
+persona.Nombre = "Adrian";
+persona.Apellidos = "Gonzalez";
+persona.Edad = 35;
+persona.Genero = TipoGenero.Masculino;
+persona.Nacionalidad = Paises.España;
+persona.Genero = (TipoGenero)1; 
 
-Class04NumeroRandom.GenerarNumerosRandom(); 
+Console.WriteLine("Nombre : " + persona.Nombre);
+Console.WriteLine("Apellidos : " + persona.Apellidos);
+Console.WriteLine("Edad : " + persona.Edad);
+Console.WriteLine("Genero : " + persona.Genero);
+
+Console.WriteLine(persona.GetNombreCompleto());       
+Console.WriteLine(persona.GetNombreCompleto(true));  
+
+
+
+
+//Class04NumeroRandom.GenerarNumerosRandom();
 
 //Console.WriteLine("Hello, Woooorld!");
 //Console.WriteLine("Dime una cadena de texto: ");
