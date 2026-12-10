@@ -4,8 +4,8 @@
 Console.WriteLine("Hello, Woooorld!");
 Console.WriteLine("Dime una cadena de texto: ");
 string text = Console.ReadLine();
-string resultado = Class04ReverseString.ReverseString(text);
-Console.WriteLine("La cadena invertida es: " + resultado);
+string resultado = Class04ReverseString.ReverseStringBuilder(text);
+Console.WriteLine(resultado);
 
 
 
