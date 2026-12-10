@@ -1,11 +1,14 @@
 ﻿using NetCoreFundamentos;
+using TextCopy;
 
 
-Console.WriteLine("Hello, Woooorld!");
-Console.WriteLine("Dime una cadena de texto: ");
-string text = Console.ReadLine();
-string resultado = Class04ReverseString.ReverseStringBuilder(text);
-Console.WriteLine(resultado);
+Class04NumeroRandom.GenerarNumerosRandom(); 
+
+//Console.WriteLine("Hello, Woooorld!");
+//Console.WriteLine("Dime una cadena de texto: ");
+//string text = ClipboardService.GetText(); 
+//string resultado = Class04ReverseString.ReverseStringBuilder(text);
+//Console.WriteLine(resultado);
 
 
 

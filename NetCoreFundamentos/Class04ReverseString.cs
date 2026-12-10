@@ -51,7 +51,7 @@ namespace NetCoreFundamentos
 
             krono.Stop();
             Console.WriteLine($"Tiempo de ejecución: {krono.ElapsedMilliseconds} ms");
-            return sb;
+            return sb.ToString();
 
         }
     }
