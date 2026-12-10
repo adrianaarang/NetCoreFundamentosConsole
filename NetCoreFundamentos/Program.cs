@@ -1,6 +1,9 @@
 ﻿using NetCoreFundamentos;
 
 Console.WriteLine("Hello, Woooorld!");
+Class03ClasesNetCore.ExcecClassChar(); 
+Class03ClasesNetCore.ExecClaseDateTime();
+Class03ClasesNetCore.ExecClassString(); 
 //TENEMOS TIPOS DE DATOS Y TODO SON CLASES
 // UNA CLASE ESTA COMPUESTA PRO PROPIEDADES Y METODOS
 //TENEMOS POO
@@ -42,15 +45,15 @@ Console.WriteLine("Hello, Woooorld!");
 //  Console.WriteLine("Valor de i : " + i);
 //}
 
-Class02DiaSemana.GetDiaSemana(25, 5, 1989);
-Console.WriteLine("Fin del programa");
-Console.WriteLine("Inicio de programa");
-Console.WriteLine("Introduzca día: ");
-int dia = int.Parse(Console.ReadLine());
-Console.WriteLine("Introduzca mes: ");
-int mes = int.Parse(Console.ReadLine());
-Console.WriteLine("Introduzca año: ");
-int anyo = int.Parse(Console.ReadLine());
-string diaSemana = Class02DiaSemana.GetDiaSemana(dia, mes, anyo);
-Console.WriteLine("El día de la semana es: " + diaSemana);
+//Class02DiaSemana.GetDiaSemana(25, 5, 1989);
+//Console.WriteLine("Fin del programa");
+//Console.WriteLine("Inicio de programa");
+//Console.WriteLine("Introduzca día: ");
+//int dia = int.Parse(Console.ReadLine());
+//Console.WriteLine("Introduzca mes: ");
+//int mes = int.Parse(Console.ReadLine());
+//Console.WriteLine("Introduzca año: ");
+//int anyo = int.Parse(Console.ReadLine());
+//string diaSemana = Class02DiaSemana.GetDiaSemana(dia, mes, anyo);
+//Console.WriteLine("El día de la semana es: " + diaSemana);
 
