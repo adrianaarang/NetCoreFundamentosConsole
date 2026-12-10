@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using System.Net.NetworkInformation;
 using System.Text;
+using System.IO;
+using System.Drawing;
 
 namespace NetCoreFundamentos
 {
@@ -9,6 +11,8 @@ namespace NetCoreFundamentos
     {
         public static void ExecClaseDateTime()
         {
+
+            
             DateTime fecha = DateTime.Now;
             Console.WriteLine("Fecha actual: " + fecha);
             Console.WriteLine("Año: " + fecha.Year);

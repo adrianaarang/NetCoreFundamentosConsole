@@ -1,9 +1,18 @@
 ﻿using NetCoreFundamentos;
 
+
 Console.WriteLine("Hello, Woooorld!");
-Class03ClasesNetCore.ExcecClassChar(); 
-Class03ClasesNetCore.ExecClaseDateTime();
-Class03ClasesNetCore.ExecClassString(); 
+Console.WriteLine("Dime una cadena de texto: ");
+string text = Console.ReadLine();
+string resultado = Class04ReverseString.ReverseString(text);
+Console.WriteLine("La cadena invertida es: " + resultado);
+
+
+
+//Class03ClasesNetCore.ExcecClassChar(); 
+//Class03ClasesNetCore.ExecClaseDateTime();
+//Class03ClasesNetCore.ExecClassString(); 
+
 //TENEMOS TIPOS DE DATOS Y TODO SON CLASES
 // UNA CLASE ESTA COMPUESTA PRO PROPIEDADES Y METODOS
 //TENEMOS POO
